@@ -70,5 +70,5 @@ Final state: Book 7 is still on loan for 30 days.
 
 ### Sources used and a written acknowledgement of any AI assistance
 
-I used two lectures provided by my teacher. I verified my program by comparing its output with the expected output in the assignment
+I used two lectures provided by my teacher. I used ChatGPT to find errors. I verified my program by comparing its output with the expected output in the assignment
 and running the provided tests.
